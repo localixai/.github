@@ -23,7 +23,6 @@
 
 | You want to | Start with |
 | --- | --- |
-| Proofread a draft in Chrome and review each edit | [Localix Grammar](https://github.com/localixai/localix-grammar) · [Install](https://grammar.localix.ai) |
 | Run Claude Code, Codex or Gemini CLI on your computer and continue from another device | [Localix Code](https://github.com/localixai/localix-code) · [Setup](https://localix.ai/code/docs/getting-started) |
 | Use a coding agent in your terminal, editor or CI pipeline | [Localix CLI](https://github.com/localixai/localix-cli) · [Install](https://cli.localix.ai) |
 | Give an agent its own desktop or mobile simulator on Apple silicon | [localix-twin](https://github.com/localixai/localix-twin) · [Quick start](https://twin.localix.ai/docs/getting-started) |
