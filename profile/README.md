@@ -15,6 +15,7 @@
 <p align="center">
   <a href="https://localix.ai">localix.ai</a> ·
   <a href="https://x.com/localixai">@localixai</a> ·
+  <a href="https://www.reddit.com/r/LocalixLab/">r/LocalixLab</a> ·
   <a href="mailto:support@localix.ai">support@localix.ai</a> ·
   <a href="https://buymeacoffee.com/localix">Buy us a coffee</a>
 </p>
